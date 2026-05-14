@@ -1,0 +1,13 @@
+{
+  "name": "gym-os-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix frontend",
+    "backend": "npm start --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "install-frontend": "npm install --prefix frontend",
+    "install-backend": "npm install --prefix backend",
+    "install-all": "npm run install-frontend && npm run install-backend"
+  }
+}
